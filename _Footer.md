@@ -1,1 +1,0 @@
-[dbdesign](‪C:\MedHistoryProject\src\dbDesign.png)![DbDesign](‪C:\MedHistoryProject\src\dbDesign.png)
