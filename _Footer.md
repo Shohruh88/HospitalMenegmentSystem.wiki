@@ -1,0 +1,1 @@
+![88.png](https://github.com/Shohruh88/HospitalMenegmentSystem/blob/master/images/image_2020-06-13_17-58-45.png)
