@@ -1,0 +1,1 @@
+![DbDesign](‪C:\MedHistoryProject\src\dbDesign.png)
